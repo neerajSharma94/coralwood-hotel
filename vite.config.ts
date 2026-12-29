@@ -2,10 +2,12 @@
 import react from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
 
-// Served from https://<user>.github.io/coralwood-hotel/ in production.
-// `vite preview` uses the same base so it behaves exactly like the deployed site.
+// Production is served from https://<user>.github.io/coralwood-hotel/. Hosts that serve from
+// the domain root (e.g. Netlify) set BASE_PATH=/. `vite preview` uses the same base as the build.
+const PRODUCTION_BASE = process.env.BASE_PATH ?? "/coralwood-hotel/";
+
 export default defineConfig(({ command, isPreview }) => ({
-    base: command === "build" || isPreview ? "/coralwood-hotel/" : "/",
+    base: command === "build" || isPreview ? PRODUCTION_BASE : "/",
     plugins: [react()],
     test: {
         globals: true,
