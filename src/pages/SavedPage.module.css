@@ -1,0 +1,78 @@
+.page {
+    padding-top: 3rem;
+}
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 1.5rem;
+}
+
+.empty {
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+    padding: 4rem 1rem;
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    color: var(--color-accent);
+}
+
+.empty h2 {
+    color: var(--color-text);
+}
+
+.compare {
+    margin-top: 3.5rem;
+}
+
+.tableWrap {
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.table th,
+.table td {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid var(--color-border);
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table thead th {
+    background: var(--color-surface-alt);
+    font-family: var(--font-serif);
+    font-size: 1rem;
+}
+
+.table tbody th {
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.table tbody tr:last-child th,
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
