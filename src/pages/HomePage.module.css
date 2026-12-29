@@ -1,0 +1,225 @@
+.hero {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: min(82vh, 720px);
+    overflow: hidden;
+    color: #fff;
+}
+
+.heroImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.heroOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgb(6 24 28 / 15%) 0%,
+        rgb(6 24 28 / 25%) 45%,
+        rgb(6 24 28 / 78%) 100%
+    );
+}
+
+.heroContent {
+    position: relative;
+    padding-block: 4rem 4.5rem;
+}
+
+.heroEyebrow {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.3rem 0.9rem;
+    border: 1px solid rgb(255 255 255 / 50%);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    backdrop-filter: blur(4px);
+}
+
+.heroTitle {
+    max-width: 14ch;
+    font-size: clamp(2.6rem, 6.5vw, 4.8rem);
+    line-height: 1.05;
+}
+
+.heroText {
+    max-width: 46ch;
+    font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+    color: rgb(255 255 255 / 90%);
+}
+
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem;
+    max-width: 640px;
+    margin-top: 2rem;
+    padding: 0.9rem;
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    color: var(--color-text);
+    box-shadow: var(--shadow-lg);
+}
+
+.searchField {
+    display: grid;
+    flex: 1 1 180px;
+    gap: 0.2rem;
+    padding: 0.2rem 0.6rem;
+}
+
+.searchField span {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+}
+
+.searchField select {
+    padding: 0.35rem 0;
+    border: none;
+    border-bottom: 1px solid var(--color-border);
+    background: transparent;
+    font-weight: 500;
+}
+
+.search button {
+    flex: 1 1 140px;
+}
+
+.highlights {
+    background: var(--color-primary);
+    color: var(--color-primary-contrast);
+}
+
+.highlightGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    padding-block: 1.75rem;
+}
+
+.highlight {
+    display: grid;
+    gap: 0.1rem;
+    text-align: center;
+}
+
+.highlight strong {
+    font-family: var(--font-serif);
+    font-size: 1.9rem;
+}
+
+.highlight span {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.roomGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    margin-top: 2.5rem;
+}
+
+.amenities {
+    background: var(--color-surface-alt);
+}
+
+.amenityGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.amenity {
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.amenity img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.amenityBody {
+    padding: 1.1rem 1.25rem 1.3rem;
+}
+
+.amenityBody h3 {
+    font-size: 1.15rem;
+}
+
+.amenityBody p {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+}
+
+.location {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+}
+
+.locationImage img {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+}
+
+.nearby {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0 0 1.75rem;
+    padding: 0;
+    list-style: none;
+}
+
+.nearby li {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 0.6rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px dashed var(--color-border);
+}
+
+.nearby svg {
+    color: var(--color-accent);
+}
+
+@media (max-width: 900px) {
+    .location {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .highlightGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
