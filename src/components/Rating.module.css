@@ -1,0 +1,14 @@
+.rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.star {
+    color: #f4b400;
+}
+
+.count {
+    color: var(--color-text-muted);
+}
